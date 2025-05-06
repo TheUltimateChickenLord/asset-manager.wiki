@@ -1,11 +1,10 @@
-# User Stories
-## Admin
+# Admin
 - As an admin, I want to create and manage user accounts so that only authorized personnel can use the system.
 - As an admin, I want to define roles and permissions, so that users see only what they need.
 - As an admin, I want to delete or deactivate user accounts to manage access so that users’ access can be revoked.
 - As an admin, I want role-based access control so that I can apply granular access to departments and users.
 
-## Manager
+# Manager
 - As a manager, I want to view all assets and their statuses so that I can oversee inventory effectively.
 - As a manager, I want to assign assets to employees so that I can track usage.
 - As a manager, I want to schedule asset maintenance so that I can reduce downtime.
@@ -21,7 +20,7 @@
 - As a manager, I want to be able to approve requests and provide assets to people so that they can request assets before pick-up making the system more efficient.
 - As a manager, I want to be able to view maintenance reports for items.
 
-## Regular User / Viewer
+# Regular User / Viewer
 - As a user, I want to view the list of assets assigned to me, so I know what equipment I'm responsible for.
 - As a user, I want to scan a QR code so that I can instantly pull up an asset's details.
 - As a user, I want to be able to see linked assets so I know what else I am in charge of.
@@ -29,12 +28,12 @@
 - As a user, I want to be able to submit a request for an asset so that they can prepare my items before I arrive.
 - As a user, I want emails when action needs to be taken such as returning an item so that I don’t get in trouble for failing to return an item.
 
-## System-Level
+# System-Level
 - As a system, I want to keep a log of all changes (CRUD operations) for audit purposes.
 - As a system, I want to validate asset data before it's saved to maintain data integrity.
 - As a system, I want to automatically notify managers when an asset is due for maintenance.
 
-## Other
+# Other
 - As a compliance officer, I want to export audit logs to meet regulatory requirements.
 - As a compliance officer, I want to view asset history including access, modification and checkout.
 - As a developer, I want to access system data through a REST API.
