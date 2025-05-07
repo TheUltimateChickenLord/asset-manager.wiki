@@ -32,12 +32,13 @@
 | last_maintenance | DATETIME      |                                               |
 | maintenance_rate | INTEGER       | Time in days until next required maintenance  |
 
-# Asset to Label Table
-| Field    | Type         | Notes |
-| -------- | ------------ | ----- |
-| id       | INTEGER (PK) |       |
-| asset_id | INTEGER (FK) |       |
-| label_id | INTEGER (FK) |       |
+# Label Mapping Table
+| Field     | Type         | Notes               |
+| --------- | ------------ | ------------------- |
+| id        | INTEGER (PK) |                     |
+| item_id   | INTEGER (FK) | id of user or asset |
+| label_id  | INTEGER (FK) |                     |
+| item_type | TEXT         | User or Asset       |
 
 # Labels Table (for asset tags)
 | Field | Type         | Notes                 |
