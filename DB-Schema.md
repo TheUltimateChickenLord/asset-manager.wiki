@@ -81,3 +81,5 @@
 | ----- | ------------ | ---------------------- |
 | id    | INTEGER (PK) |                        |
 | name  | TEXT         | e.g., "Onboarding Kit" |
+
+![erd](https://github.com/user-attachments/assets/8ede7be4-5664-4bd4-9df2-ebfbd36a7562)
