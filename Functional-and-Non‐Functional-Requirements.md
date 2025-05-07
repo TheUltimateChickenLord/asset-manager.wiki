@@ -29,10 +29,9 @@ Functional requirements define the behaviours and features of the system.
 - **FR3.4**: The system shall allow assets to be checked back in and update their status as available.
 
 ## 4. Notifications and Alerts
-- **FR4.1**: The system shall notify managers when asset stock is low.
-- **FR4.2**: The system shall send email reminders to users for asset return deadlines.
-- **FR4.3**: The system shall notify managers of scheduled or overdue asset maintenance.
-- **FR4.4**: The system shall notify users of approved asset requests.
+- **FR4.1**: The system shall send email reminders to users for asset return deadlines.
+- **FR4.2**: The system shall notify managers of scheduled or overdue asset maintenance.
+- **FR4.3**: The system shall notify users of approved asset requests.
 
 ## 5. Reports and Audit Logs
 - **FR5.1**: The system shall generate reports detailing asset status, maintenance history, and inventory levels.
