@@ -1,13 +1,15 @@
 # Users Table
-| Field         | Type          | Notes                  |
-| ------------- | ------------- | ---------------------- |
-| id            | INTEGER (PK)  | Primary Key            |
-| name          | TEXT          | Full name              |
-| email         | TEXT (UNIQUE) | User email             |
-| password_hash | TEXT          |                        |
-| password_salt | TEXT          |                        |
-| is_active     | BOOLEAN       | For deactivating users |
-| created_at    | DATETIME      |                        |
+| Field          | Type          | Notes                        |
+| -------------- | ------------- | ---------------------------- |
+| id             | INTEGER (PK)  | Primary Key                  |
+| name           | TEXT (UNIQUE) | Full name                    |
+| email          | TEXT (UNIQUE) | User email                   |
+| password_hash  | TEXT          |                              |
+| password_salt  | TEXT          |                              |
+| is_disabled    | BOOLEAN       | For deactivating users       |
+| is_deleted     | BOOLEAN       | For soft deleting users      |
+| created_at     | DATETIME      |                              |
+| reset_password | BOOLEAN       | Reset required on next login |
 
 # Roles Table
 | Field   | Type         | Notes                    |
@@ -28,17 +30,23 @@
 | purchase_date    | DATE          |                                               |
 | purchase_cost    | REAL          |                                               |
 | created_at       | DATETIME      |                                               |
-| kit_id           | INTEGER (FK)  | Optional for kit                              |
 | last_maintenance | DATETIME      |                                               |
 | maintenance_rate | INTEGER       | Time in days until next required maintenance  |
+| is_deleted       | BOOLEAN       | For soft deleting assets                      |
 
-# Label Mapping Table
-| Field     | Type         | Notes               |
-| --------- | ------------ | ------------------- |
-| id        | INTEGER (PK) |                     |
-| item_id   | INTEGER (FK) | id of user or asset |
-| label_id  | INTEGER (FK) |                     |
-| item_type | TEXT         | User or Asset       |
+# Label Mapping User Table
+| Field     | Type         | Notes      |
+| --------- | ------------ | ---------- |
+| id        | INTEGER (PK) |            |
+| item_id   | INTEGER (FK) | id of user |
+| label_id  | INTEGER (FK) |            |
+
+# Label Mapping Asset Table
+| Field     | Type         | Notes       |
+| --------- | ------------ | ----------- |
+| id        | INTEGER (PK) |             |
+| item_id   | INTEGER (FK) | id of asset |
+| label_id  | INTEGER (FK) |             |
 
 # Labels Table (for asset tags)
 | Field | Type         | Notes                 |
@@ -47,12 +55,12 @@
 | name  | TEXT         | e.g., "Remote", "Dev" |
 
 # Linked Assets Table
-| Field        | Type         | Notes                                |
-| ------------ | ------------ | ------------------------------------ |
-| id           | INTEGER (PK) |                                      |
-| asset_id     | INTEGER (FK) | Main asset                           |
-| linked_id    | INTEGER (FK) | Linked asset (e.g., license, device) |
-| relationship | TEXT         | License, consumable                  |
+| Field        | Type         | Notes                                   |
+| ------------ | ------------ | --------------------------------------- |
+| id           | INTEGER (PK) |                                         |
+| asset_id     | INTEGER (FK) | Main asset                              |
+| linked_id    | INTEGER (FK) | Linked asset (e.g., license, device)    |
+| relationship | TEXT         | 'License', 'Consumable' or 'Peripheral' |
 
 # Asset Assignments Table
 | Field          | Type         | Notes                      |
@@ -75,11 +83,5 @@
 | justification | TEXT         | Why the user needs the asset |
 | requested_at  | DATETIME     |                              |
 | approved_by   | INTEGER (FK) | Manager/admin                |
-
-# Kits Table (Group of assets)
-| Field | Type         | Notes                  |
-| ----- | ------------ | ---------------------- |
-| id    | INTEGER (PK) |                        |
-| name  | TEXT         | e.g., "Onboarding Kit" |
 
 ![erd](https://github.com/user-attachments/assets/8ede7be4-5664-4bd4-9df2-ebfbd36a7562)
