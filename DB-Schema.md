@@ -84,4 +84,4 @@
 | requested_at  | DATETIME     |                              |
 | approved_by   | INTEGER (FK) | Manager/admin                |
 
-![erd](https://github.com/user-attachments/assets/8ede7be4-5664-4bd4-9df2-ebfbd36a7562)
+![ERD drawio](https://github.com/user-attachments/assets/d47135ea-a9aa-40e8-9d13-61aedeb5b52a)
